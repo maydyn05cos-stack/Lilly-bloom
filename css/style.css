@@ -514,15 +514,7 @@ body.nav-open { overflow: hidden; }
 /* =========================================================
    特集
 ========================================================= */
-.feature {
-  /* ピンク地にうっすら透ける互い違いドット */
-  background-color: var(--pink);
-  background-image:
-    radial-gradient(rgba(28, 27, 26, 0.13) 1.8px, transparent 2.2px),
-    radial-gradient(rgba(28, 27, 26, 0.13) 1.8px, transparent 2.2px);
-  background-size: 30px 30px;
-  background-position: 0 0, 15px 15px;
-}
+.feature { background: var(--pink); }
 .feature .display em { color: var(--black); }
 .feature .section-ja { color: var(--ink); }
 .feature-grid { display: grid; gap: 40px 20px; }
