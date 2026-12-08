@@ -40,6 +40,7 @@ Lilly-bloom/
 - **カテゴリーを追加する** … `js/config.js` の `categories` に1行追加します。カテゴリー写真・絞り込みボタン・フッターに自動で反映されます。
 - **特集を変える** … `data/features.js` のタイトル・説明文・写真を書き換えます。`url` を入れると「Coming soon」が「Read more」に変わり、リンクになります。
 - **カテゴリー写真を差し替える** … 写真を `images/` に入れ、`js/config.js` の `categories` の `image` を変更します。実際の商品写真なら `isImage: false` にします。
+- **メインビジュアル右の写真を差し替える** … 新しい写真を `images/photos/hero-2.jpg` という名前で上書き保存するだけで変わります（縦長、横1200×縦1500px程度がおすすめ）。`index.html` の `hero-2.jpg` の `alt`（写真の説明文）も合わせて書き換え、`images/CREDITS.md` の出典も更新してください。
 - **イメージ写真を差し替える** … 商品未登録時の写真は `js/config.js` の `sampleImages` で設定しています。
 - **SNSのURLを登録する** … `js/config.js` の `url: ""` に正式なURLを入れます（Instagram / Threads / note / 楽天ROOM）。空のままだと「準備中」と表示されます。
 - **色を変える** … `css/style.css` の先頭（`:root`）の色を変更します。
