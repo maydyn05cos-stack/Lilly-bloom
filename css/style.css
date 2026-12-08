@@ -137,12 +137,16 @@ em { font-style: italic; }
   color: var(--ink-soft);
 }
 
-/* 黒の大きめドット柄 */
+/* 黒のドット柄（互い違いに並ぶ小さめのドット・大人可愛く控えめに） */
 .dots {
   position: absolute;
   pointer-events: none;
-  background-image: radial-gradient(var(--black) 2.6px, transparent 3px);
-  background-size: 20px 20px;
+  background-image:
+    radial-gradient(var(--black) 1.9px, transparent 2.3px),
+    radial-gradient(var(--black) 1.9px, transparent 2.3px);
+  background-size: 22px 22px;
+  background-position: 0 0, 11px 11px;
+  opacity: 0.5;
 }
 
 /* イメージ写真の表示（実際の商品と区別するため） */
@@ -287,7 +291,7 @@ body.nav-open { overflow: hidden; }
   width: 38%; height: 30%;
   right: -4%; top: 4%;
   z-index: 0;
-  opacity: 0.9;
+  opacity: 0.55;
 }
 .hero-circle {
   position: absolute;
@@ -485,7 +489,7 @@ body.nav-open { overflow: hidden; }
    商品カテゴリー
 ========================================================= */
 .category { overflow: hidden; }
-.dots--category { width: 160px; height: 120px; right: -40px; top: 24px; opacity: 0.85; }
+.dots--category { width: 154px; height: 110px; right: -20px; top: 28px; opacity: 0.45; }
 .category-grid {
   position: relative;
   display: grid;
@@ -510,7 +514,15 @@ body.nav-open { overflow: hidden; }
 /* =========================================================
    特集
 ========================================================= */
-.feature { background: var(--pink); }
+.feature {
+  /* ピンク地にうっすら透ける互い違いドット */
+  background-color: var(--pink);
+  background-image:
+    radial-gradient(rgba(28, 27, 26, 0.13) 1.8px, transparent 2.2px),
+    radial-gradient(rgba(28, 27, 26, 0.13) 1.8px, transparent 2.2px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
 .feature .display em { color: var(--black); }
 .feature .section-ja { color: var(--ink); }
 .feature-grid { display: grid; gap: 40px 20px; }
@@ -547,7 +559,7 @@ body.nav-open { overflow: hidden; }
 ========================================================= */
 .story-inner { display: grid; gap: 48px; align-items: center; }
 .story-visual { position: relative; padding: 0 24px 24px 0; }
-.dots--story { right: 0; bottom: 0; width: 60%; height: 60%; }
+.dots--story { right: 0; bottom: 0; width: 60%; height: 60%; opacity: 0.4; }
 .story-photo { position: relative; aspect-ratio: 4 / 3; overflow: hidden; z-index: 1; }
 .story-photo img { width: 100%; height: 100%; object-fit: cover; }
 .story-text .section-display { font-size: clamp(44px, 7vw, 84px); }
@@ -566,8 +578,10 @@ body.nav-open { overflow: hidden; }
 .dots--sns {
   right: -30px; bottom: -30px;
   width: 220px; height: 160px;
-  background-image: radial-gradient(var(--white) 2.6px, transparent 3px);
-  opacity: 0.35;
+  background-image:
+    radial-gradient(var(--white) 1.9px, transparent 2.3px),
+    radial-gradient(var(--white) 1.9px, transparent 2.3px);
+  opacity: 0.22;
 }
 .sns-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; position: relative; }
 .sns-item {
@@ -603,10 +617,13 @@ a.sns-item:hover { background: var(--white); color: var(--black); }
 .footer-nav a:hover { color: var(--pink-deep); }
 .footer-pending { color: var(--ink-soft); font-size: 13px; }
 .footer-dots {
-  height: 16px;
-  background-image: radial-gradient(var(--black) 2.6px, transparent 3px);
-  background-size: 20px 16px;
-  opacity: 0.85;
+  height: 22px;
+  background-image:
+    radial-gradient(var(--black) 1.7px, transparent 2.1px),
+    radial-gradient(var(--black) 1.7px, transparent 2.1px);
+  background-size: 22px 22px;
+  background-position: 0 0, 11px 11px;
+  opacity: 0.4;
 }
 .footer-bottom { padding-block: 18px 28px; text-align: center; font-size: 12px; color: var(--ink-soft); }
 .footer-note { margin-bottom: 6px; }
