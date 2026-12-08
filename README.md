@@ -24,7 +24,9 @@ Lilly-bloom/
 ├── js/
 │   ├── config.js           … サイト設定（SNSのURL・カテゴリー名・購入ボタンの文言・イメージ写真）
 │   └── main.js             … 動き（メニュー、おすすめ／新着の表示と絞り込み）
-├── data/products.js        … 商品データ（おすすめ・新着はここから自動表示）
+├── data/
+│   ├── products.js         … 商品データ（おすすめ・新着はここから自動表示）
+│   └── features.js         … 特集データ（タイトル・説明文・写真）
 └── images/
     ├── logo-horizontal.jpg … ヘッダー用の横長ロゴ（既存ロゴから作成）
     ├── photos/             … イメージ写真（Unsplash・実際の商品ではありません）
@@ -34,6 +36,10 @@ Lilly-bloom/
 ## よくある更新作業
 
 - **商品を追加する** … 商品写真を `images/products/` に入れ、`data/products.js` に見本どおり追記します。商品を1つでも登録すると、イメージ写真の仮表示は自動で消えます。
+- **価格を変える** … `data/products.js` の該当商品の `price`（セール時は `compareAtPrice` も）を書き換えます。
+- **カテゴリーを追加する** … `js/config.js` の `categories` に1行追加します。カテゴリー写真・絞り込みボタン・フッターに自動で反映されます。
+- **特集を変える** … `data/features.js` のタイトル・説明文・写真を書き換えます。`url` を入れると「Coming soon」が「Read more」に変わり、リンクになります。
+- **カテゴリー写真を差し替える** … 写真を `images/` に入れ、`js/config.js` の `categories` の `image` を変更します。実際の商品写真なら `isImage: false` にします。
 - **イメージ写真を差し替える** … 商品未登録時の写真は `js/config.js` の `sampleImages` で設定しています。
 - **SNSのURLを登録する** … `js/config.js` の `url: ""` に正式なURLを入れます（Instagram / Threads / note / 楽天ROOM）。空のままだと「準備中」と表示されます。
 - **色を変える** … `css/style.css` の先頭（`:root`）の色を変更します。

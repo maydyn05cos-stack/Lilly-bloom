@@ -5,7 +5,10 @@
 - ライセンス：Unsplash License（https://unsplash.com/license）
   - 商用・非商用を問わず無料で使用できます。許可やクレジット表記は不要です（このファイルで出典を記録しています）。
   - 禁止事項：写真をそのまま（加工せずに）販売すること、Unsplashと同様の写真配信サービスを作ること。
-- 人物が写っている写真（hero-2.jpg）は、LILLY BLOOMの関係者や商品の利用者として紹介しないでください。
+- 人物が写っている写真（hero-2.jpg）について
+  - Unsplash は被写体本人の使用許諾（モデルリリース）を保証していません。そのため、顔が小さく正面を向いていない写真を選んでいます。
+  - LILLY BLOOMの関係者・商品の利用者・推薦者であるかのように紹介しないでください。商品と一緒に使う広告（チラシ・SNS広告など）にも使わないでください。
+  - 正式な公開や広告には、モデルの許諾がある写真（自社撮影や有料素材）に差し替えることをおすすめします。
 - ブランドのロゴや商品名がはっきり写っている写真は使用していません。
 
 **いずれもイメージ写真であり、LILLY BLOOMの実際の商品ではありません。**
@@ -15,8 +18,8 @@
 | ファイル | 使用場所 | 元画像 |
 |---|---|---|
 | hero-1.jpg | メインビジュアル（左） | https://images.unsplash.com/photo-1608571423902-eed4a5ad8108 |
-| hero-2.jpg | メインビジュアル（右） | https://images.unsplash.com/photo-1515372039744-b8f02a3ae446 |
-| category-beauty.jpg | カテゴリー（美容） | https://images.unsplash.com/photo-1576426863848-c21f53c60b19 |
+| hero-2.jpg | メインビジュアル（右） | https://images.unsplash.com/photo-1609357605129-26f69add5d6e |
+| category-beauty.jpg | カテゴリー（美容） | https://images.unsplash.com/photo-1617897903246-719242758050 |
 | category-wellness.jpg | カテゴリー（健康） | https://images.unsplash.com/photo-1582793988951-9aed5509eb97 |
 | category-fashion.jpg | カテゴリー（ファッション） | https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3 |
 | category-lifestyle.jpg | カテゴリー（暮らし・雑貨） | https://images.unsplash.com/photo-1590439471364-192aa70c0b53 |

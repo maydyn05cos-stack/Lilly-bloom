@@ -66,7 +66,7 @@
         <figcaption class="photo-note">Image</figcaption>
       </figure>
       <figure class="hero-photo hero-photo--2">
-        <img src="images/photos/hero-2.jpg" alt="白いワンピースで階段を降りる女性（イメージ）" width="1200" height="1500" fetchpriority="high">
+        <img src="images/photos/hero-2.jpg" alt="緑の小道を歩くグリーンのワンピースの女性（イメージ）" width="1200" height="1500" fetchpriority="high">
         <figcaption class="photo-note">Image</figcaption>
       </figure>
       <span class="dots dots--hero" aria-hidden="true"></span>
@@ -129,10 +129,6 @@
 
       <div class="chips" id="product-filter" aria-label="カテゴリーで絞り込み">
         <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" class="chip" data-filter="beauty" aria-pressed="false">Beauty</button>
-        <button type="button" class="chip" data-filter="wellness" aria-pressed="false">Wellness</button>
-        <button type="button" class="chip" data-filter="fashion" aria-pressed="false">Fashion</button>
-        <button type="button" class="chip" data-filter="lifestyle" aria-pressed="false">Lifestyle</button>
       </div>
 
       <p class="products-notice" id="products-notice" hidden></p>
@@ -155,58 +151,14 @@
         <p class="section-ja">カテゴリーから探す</p>
       </header>
 
-      <ul class="category-grid">
-        <li>
-          <a class="category-card" href="#products" data-filter="beauty">
-            <figure class="category-photo">
-              <img src="images/photos/category-beauty.jpg" alt="大理石の上の美容液ボトル（イメージ）" width="900" height="1125" loading="lazy">
-              <figcaption class="photo-note">Image</figcaption>
-            </figure>
-            <span class="category-num">01</span>
-            <span class="category-en">Beauty</span>
-            <span class="category-ja">美容・コスメ</span>
-          </a>
-        </li>
-        <li>
-          <a class="category-card" href="#products" data-filter="wellness">
-            <figure class="category-photo">
-              <img src="images/photos/category-wellness.jpg" alt="緑色のパウダーとお茶（イメージ）" width="900" height="1125" loading="lazy">
-              <figcaption class="photo-note">Image</figcaption>
-            </figure>
-            <span class="category-num">02</span>
-            <span class="category-en">Wellness</span>
-            <span class="category-ja">健康・インナーケア</span>
-          </a>
-        </li>
-        <li>
-          <a class="category-card" href="#products" data-filter="fashion">
-            <figure class="category-photo">
-              <img src="images/photos/category-fashion.jpg" alt="ラックに掛けた洋服と帽子（イメージ）" width="900" height="1125" loading="lazy">
-              <figcaption class="photo-note">Image</figcaption>
-            </figure>
-            <span class="category-num">03</span>
-            <span class="category-en">Fashion</span>
-            <span class="category-ja">ファッション・小物</span>
-          </a>
-        </li>
-        <li>
-          <a class="category-card" href="#products" data-filter="lifestyle">
-            <figure class="category-photo">
-              <img src="images/photos/category-lifestyle.jpg" alt="タオルとボディブラシ、石けん（イメージ）" width="900" height="1125" loading="lazy">
-              <figcaption class="photo-note">Image</figcaption>
-            </figure>
-            <span class="category-num">04</span>
-            <span class="category-en">Lifestyle</span>
-            <span class="category-ja">暮らし・雑貨</span>
-          </a>
-        </li>
-      </ul>
+      <!-- カテゴリーは js/config.js の categories から自動で並びます -->
+      <ul class="category-grid" id="category-grid"></ul>
     </div>
   </section>
 
   <!-- ============================================
        6. 特集（季節のおすすめ・美容・健康）
-       記事ができたら href にページのURLを入れてください。
+       内容は data/features.js で編集できます。
   ============================================= -->
   <section class="section feature" id="feature">
     <div class="container">
@@ -218,46 +170,8 @@
         </div>
       </header>
 
-      <div class="feature-grid">
-        <article class="feature-card feature-card--main">
-          <figure class="feature-photo">
-            <img src="images/photos/feature-season.jpg" alt="タオルとボトル、チューリップ（イメージ）" width="1400" height="1000" loading="lazy">
-            <figcaption class="photo-note">Image</figcaption>
-          </figure>
-          <div class="feature-body">
-            <p class="feature-no">Vol.01 — Seasonal</p>
-            <h3 class="feature-title"><span class="display">Winter Ritual</span>季節のおすすめ</h3>
-            <p class="feature-text">乾燥が気になる季節に。心と肌をゆるめる、冬のセルフケア習慣をご紹介します。</p>
-            <p class="coming-soon">Coming soon</p>
-          </div>
-        </article>
-
-        <article class="feature-card">
-          <figure class="feature-photo">
-            <img src="images/photos/feature-beauty.jpg" alt="ニットに添えた手とネイル（イメージ）" width="900" height="1000" loading="lazy">
-            <figcaption class="photo-note">Image</figcaption>
-          </figure>
-          <div class="feature-body">
-            <p class="feature-no">Vol.02 — Beauty</p>
-            <h3 class="feature-title"><span class="display">Beauty Notes</span>美容特集</h3>
-            <p class="feature-text">毎日のスキンケアを、自分をいたわる時間に。</p>
-            <p class="coming-soon">Coming soon</p>
-          </div>
-        </article>
-
-        <article class="feature-card">
-          <figure class="feature-photo">
-            <img src="images/photos/feature-wellness.jpg" alt="グリーンスムージーと果物（イメージ）" width="900" height="1000" loading="lazy">
-            <figcaption class="photo-note">Image</figcaption>
-          </figure>
-          <div class="feature-body">
-            <p class="feature-no">Vol.03 — Wellness</p>
-            <h3 class="feature-title"><span class="display">Inner Green</span>健康特集</h3>
-            <p class="feature-text">内側から整える、小さな習慣のヒント。</p>
-            <p class="coming-soon">Coming soon</p>
-          </div>
-        </article>
-      </div>
+      <!-- 特集は data/features.js から自動で並びます -->
+      <div class="feature-grid" id="feature-grid"></div>
     </div>
   </section>
 
@@ -324,12 +238,7 @@
     <nav class="footer-nav" aria-label="フッターメニュー">
       <div>
         <p class="footer-heading">Shop</p>
-        <ul>
-          <li><a href="#products" data-filter="beauty">美容・コスメ</a></li>
-          <li><a href="#products" data-filter="wellness">健康・インナーケア</a></li>
-          <li><a href="#products" data-filter="fashion">ファッション・小物</a></li>
-          <li><a href="#products" data-filter="lifestyle">暮らし・雑貨</a></li>
-        </ul>
+        <ul id="footer-shop"></ul>
       </div>
       <div>
         <p class="footer-heading">About</p>
@@ -361,6 +270,7 @@
 
 <script src="js/config.js"></script>
 <script src="data/products.js"></script>
+<script src="data/features.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

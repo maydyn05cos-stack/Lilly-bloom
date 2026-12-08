@@ -14,12 +14,15 @@ window.LILLY_CONFIG = {
     { name: "楽天ROOM",   url: "" }
   ],
 
-  /* カテゴリーの表示名（商品データの category と対応） */
+  /* カテゴリー
+     ・ここに追加すると、カテゴリー写真・絞り込みボタン・フッターに自動で反映されます。
+     ・キー（beauty など）は、商品データの category と同じ英小文字にしてください。
+     ・isImage: true はイメージ写真（「Image」表示）。実際の商品写真なら false にします。 */
   categories: {
-    beauty:    { en: "Beauty",    ja: "美容" },
-    wellness:  { en: "Wellness",  ja: "健康" },
-    fashion:   { en: "Fashion",   ja: "ファッション" },
-    lifestyle: { en: "Lifestyle", ja: "暮らし・雑貨" }
+    beauty:    { en: "Beauty",    ja: "美容",         sub: "美容・コスメ",       image: "images/photos/category-beauty.jpg",    alt: "ユーカリとリネンに置いた美容オイルのボトル（イメージ）", isImage: true },
+    wellness:  { en: "Wellness",  ja: "健康",         sub: "健康・インナーケア", image: "images/photos/category-wellness.jpg",  alt: "緑色のパウダーとお茶（イメージ）",                       isImage: true },
+    fashion:   { en: "Fashion",   ja: "ファッション", sub: "ファッション・小物", image: "images/photos/category-fashion.jpg",   alt: "ラックに掛けた洋服と帽子（イメージ）",                   isImage: true },
+    lifestyle: { en: "Lifestyle", ja: "暮らし・雑貨", sub: "暮らし・雑貨",       image: "images/photos/category-lifestyle.jpg", alt: "タオルとボディブラシ、石けん（イメージ）",               isImage: true }
   },
 
   /* 価格・購入ボタンの表示 */

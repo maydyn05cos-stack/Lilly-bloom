@@ -198,14 +198,74 @@
     });
   }
 
+  /* ---------- カテゴリー（js/config.js の categories から生成） ---------- */
+  var catKeys = Object.keys(categories);
+
+  /* 絞り込みボタン */
+  if (chips) {
+    chips.insertAdjacentHTML("beforeend", catKeys.map(function (key) {
+      return '<button type="button" class="chip" data-filter="' + escapeHtml(key) + '" aria-pressed="false">' +
+        escapeHtml(categories[key].en) + "</button>";
+    }).join(""));
+  }
+
+  /* カテゴリー写真 */
+  var catGrid = document.getElementById("category-grid");
+  if (catGrid) {
+    catGrid.innerHTML = catKeys.map(function (key, i) {
+      var c = categories[key];
+      var num = String(i + 1).padStart(2, "0");
+      return (
+        '<li><a class="category-card" href="#products" data-filter="' + escapeHtml(key) + '">' +
+        '<figure class="category-photo">' +
+        (c.image ? '<img src="' + escapeHtml(c.image) + '" alt="' + escapeHtml(c.alt || c.ja) + '" loading="lazy">' : "") +
+        (c.isImage ? '<figcaption class="photo-note">Image</figcaption>' : "") +
+        "</figure>" +
+        '<span class="category-num">' + num + "</span>" +
+        '<span class="category-en">' + escapeHtml(c.en) + "</span>" +
+        '<span class="category-ja">' + escapeHtml(c.sub || c.ja) + "</span>" +
+        "</a></li>"
+      );
+    }).join("");
+  }
+
+  /* フッターのカテゴリーリンク */
+  var footerShop = document.getElementById("footer-shop");
+  if (footerShop) {
+    footerShop.innerHTML = catKeys.map(function (key) {
+      return '<li><a href="#products" data-filter="' + escapeHtml(key) + '">' +
+        escapeHtml(categories[key].sub || categories[key].ja) + "</a></li>";
+    }).join("");
+  }
+
   /* カテゴリー写真・フッターのリンクから商品一覧を絞り込み */
-  document.querySelectorAll('a[href="#products"][data-filter]').forEach(function (link) {
-    link.addEventListener("click", function () {
-      setFilter(link.getAttribute("data-filter"));
-    });
+  document.addEventListener("click", function (e) {
+    var link = e.target.closest('a[href="#products"][data-filter]');
+    if (link) setFilter(link.getAttribute("data-filter"));
   });
 
   render();
+
+  /* ---------- 特集（data/features.js から生成） ---------- */
+  var featureGrid = document.getElementById("feature-grid");
+  var features = Array.isArray(window.LILLY_FEATURES) ? window.LILLY_FEATURES.filter(Boolean) : [];
+  if (featureGrid) {
+    featureGrid.innerHTML = features.map(function (f) {
+      var body =
+        '<figure class="feature-photo">' +
+        (f.image ? '<img src="' + escapeHtml(f.image) + '" alt="' + escapeHtml(f.alt || f.titleJa) + '" loading="lazy">' : "") +
+        (f.isImage ? '<figcaption class="photo-note">Image</figcaption>' : "") +
+        "</figure>" +
+        '<div class="feature-body">' +
+        '<p class="feature-no">' + escapeHtml(f.label) + "</p>" +
+        '<h3 class="feature-title"><span class="display">' + escapeHtml(f.titleEn) + "</span>" + escapeHtml(f.titleJa) + "</h3>" +
+        '<p class="feature-text">' + escapeHtml(f.text) + "</p>" +
+        (f.url ? '<p class="coming-soon">Read more</p>' : '<p class="coming-soon">Coming soon</p>') +
+        "</div>";
+      var inner = f.url ? '<a href="' + escapeHtml(f.url) + '">' + body + "</a>" : body;
+      return '<article class="feature-card' + (f.main ? " feature-card--main" : "") + '">' + inner + "</article>";
+    }).join("");
+  }
 
   /* ---------- SNS ---------- */
   var snsList = document.getElementById("sns-list");

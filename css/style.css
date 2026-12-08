@@ -412,7 +412,7 @@ body.nav-open { overflow: hidden; }
   border-left: 3px solid var(--pink-deep);
 }
 
-.product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 12px; }
+.product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 36px 12px; }  /* スマホ：2列 */
 .product-photo {
   position: relative;
   aspect-ratio: 4 / 5;
@@ -439,9 +439,9 @@ body.nav-open { overflow: hidden; }
   text-transform: uppercase;
   color: var(--green);
 }
-.product-name { font-size: 15px; font-weight: 500; line-height: 1.6; margin-top: 2px; }
+.product-name { font-size: clamp(14px, 1.6vw, 16px); font-weight: 500; line-height: 1.6; margin-top: 4px; }
 .product-desc { font-size: 13px; color: var(--ink-soft); line-height: 1.7; margin-top: 4px; }
-.product-price { font-size: 16px; font-weight: 500; margin-top: 6px; }
+.product-price { font-size: clamp(15px, 1.7vw, 17px); font-weight: 500; margin-top: 6px; letter-spacing: 0.02em; }
 .product-price .compare { color: var(--ink-soft); text-decoration: line-through; font-size: 13px; font-weight: 400; margin-right: 6px; }
 .product-price .tax { font-size: 11px; color: var(--ink-soft); font-weight: 400; }
 .product-buy {
@@ -479,7 +479,7 @@ body.nav-open { overflow: hidden; }
   background: var(--white);
   color: var(--ink-soft);
 }
-.sample-status { font-size: 13px; color: var(--ink-soft); margin-top: 2px; }
+.sample-status { font-size: 14px; color: var(--ink-soft); margin-top: 4px; }
 
 /* =========================================================
    商品カテゴリー
@@ -527,6 +527,7 @@ body.nav-open { overflow: hidden; }
   flex-direction: column;
 }
 .feature-title .display { font-size: clamp(34px, 4.6vw, 52px); letter-spacing: 0; margin-bottom: 6px; }
+.feature-card > a { display: block; }
 .feature-card--main .feature-title .display { font-size: clamp(40px, 6vw, 72px); }
 .feature-text { font-size: 15px; }
 .coming-soon {
@@ -623,7 +624,7 @@ a.sns-item:hover { background: var(--white); color: var(--black); }
   .section-head { flex-direction: row; justify-content: space-between; align-items: flex-end; }
   .section-head--center { flex-direction: column; align-items: center; }
 
-  .product-grid { grid-template-columns: repeat(4, 1fr); gap: 40px 14px; }
+  .product-grid { gap: 48px 20px; }  /* iPad：2列 */
   .category-grid { gap: 36px 20px; }
 
   .feature-grid { grid-template-columns: 1fr 1fr; }
@@ -694,7 +695,7 @@ a.sns-item:hover { background: var(--white); color: var(--black); }
 
   .concept-inner { grid-template-columns: 1.15fr 1fr; gap: 72px; align-items: center; }
 
-  .product-grid { gap: 48px 22px; }
+  .product-grid { grid-template-columns: repeat(4, 1fr); gap: 52px 24px; }  /* パソコン：4列 */
 
   .category-grid { grid-template-columns: repeat(4, 1fr); gap: 24px; }
   .category-grid li:nth-child(even) { margin-top: 64px; }
