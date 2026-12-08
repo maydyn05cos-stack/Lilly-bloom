@@ -14,13 +14,18 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Shippori+Mincho:wght@500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@400;500&family=Shippori+Mincho:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <a class="skip-link" href="#main">本文へスキップ</a>
+
+<!-- お知らせバー -->
+<div class="announce">
+  <p><span class="announce-en">Opening soon</span>オンラインストアは現在準備中です</p>
+</div>
 
 <!-- ============================================
      1. ヘッダー
@@ -33,11 +38,11 @@
 
     <nav class="global-nav" id="global-nav" aria-label="メインメニュー">
       <ul>
-        <li><a href="#products">Shop</a></li>
-        <li><a href="#category">Category</a></li>
-        <li><a href="#feature">Feature</a></li>
-        <li><a href="#story">Story</a></li>
-        <li><a href="#sns">Follow</a></li>
+        <li><a href="#products">Shop<span>商品</span></a></li>
+        <li><a href="#category">Category<span>カテゴリー</span></a></li>
+        <li><a href="#feature">Feature<span>特集</span></a></li>
+        <li><a href="#story">Story<span>ブランドについて</span></a></li>
+        <li><a href="#sns">Follow<span>公式アカウント</span></a></li>
       </ul>
     </nav>
 
@@ -52,49 +57,73 @@
 <main id="main">
 
   <!-- ============================================
-       2. メインビジュアル
+       2. メインビジュアル（写真2枚＋大きな英字）
   ============================================= -->
   <section class="hero" aria-label="メインビジュアル">
-    <figure class="hero-photo">
-      <img src="images/photos/hero.jpg" alt="窓辺の光の中に飾られたピンクのチューリップ" width="1800" height="1200" fetchpriority="high">
-      <figcaption class="photo-note">Image photo</figcaption>
-    </figure>
+    <div class="hero-photos">
+      <figure class="hero-photo hero-photo--1">
+        <img src="images/photos/hero-1.jpg" alt="植物の影が落ちる台に置かれた美容オイルのボトル（イメージ）" width="1200" height="1500" fetchpriority="high">
+        <figcaption class="photo-note">Image</figcaption>
+      </figure>
+      <figure class="hero-photo hero-photo--2">
+        <img src="images/photos/hero-2.jpg" alt="白いワンピースで階段を降りる女性（イメージ）" width="1200" height="1500" fetchpriority="high">
+        <figcaption class="photo-note">Image</figcaption>
+      </figure>
+      <span class="dots dots--hero" aria-hidden="true"></span>
+      <span class="hero-circle" aria-hidden="true"></span>
+    </div>
+
     <div class="hero-copy">
-      <p class="hero-en">Bloom with nature,<br>beautifully as you are.</p>
+      <p class="hero-kicker">Select shop for women — Beauty / Wellness / Fashion / Lifestyle</p>
+      <h1 class="hero-title">Bloom<br><em>your own</em> Happiness.</h1>
       <p class="hero-ja">自然とともに、自分らしく美しく。</p>
+      <div class="hero-actions">
+        <a class="btn btn--dark" href="#products">Shop now<span>商品を見る</span></a>
+        <a class="btn btn--line" href="#story">Our story<span>ブランドについて</span></a>
+      </div>
     </div>
   </section>
+
+  <!-- 流れる英字の帯 -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Beauty</span><i>✿</i><span>Wellness</span><i>✿</i><span>Fashion</span><i>✿</i><span>Lifestyle</span><i>✿</i>
+      <span>Beauty</span><i>✿</i><span>Wellness</span><i>✿</i><span>Fashion</span><i>✿</i><span>Lifestyle</span><i>✿</i>
+    </div>
+  </div>
 
   <!-- ============================================
        3. キャッチコピー
   ============================================= -->
   <section class="section concept" id="concept">
-    <div class="container narrow">
-      <p class="eyebrow">Concept</p>
-      <h1 class="catch">自分を大切にすることから、<br>綺麗は始まる。</h1>
-      <p class="lead">
-        日々の小さな習慣を通じて、<br class="sp-only">
-        女性が自分らしく美しく、<br>
-        心豊かに過ごせる商品を届ける<br class="sp-only">
-        セレクトショップです。
-      </p>
+    <div class="container concept-inner">
+      <p class="display concept-en">Beauty begins<br>with <em>self-care.</em></p>
+      <div class="concept-text">
+        <p class="label">Concept</p>
+        <h2 class="catch">自分を大切にすることから、<br>綺麗は始まる。</h2>
+        <p class="lead">
+          日々の小さな習慣を通じて、女性が自分らしく美しく、心豊かに過ごせる商品を届けるセレクトショップです。
+          美容・健康・ファッション・暮らし。毎日を少しだけ特別にするアイテムを、自然の美しさとともにお届けします。
+        </p>
+      </div>
     </div>
   </section>
 
   <!-- ============================================
-       4. おすすめ商品・新着商品
+       4. おすすめ・新着商品
        商品は data/products.js で管理しています。
   ============================================= -->
   <section class="section products" id="products">
     <div class="container">
-      <header class="section-head section-head--split">
+      <header class="section-head">
         <div>
-          <p class="eyebrow">Shop</p>
-          <h2 class="section-title">おすすめ・新着アイテム</h2>
+          <p class="label">Shop</p>
+          <h2 class="display section-display">New &amp; <em>Pick up</em></h2>
+          <p class="section-ja">おすすめ・新着アイテム</p>
         </div>
         <div class="tabs" role="tablist" aria-label="商品の表示切り替え" id="product-tabs">
           <button type="button" class="tab is-active" role="tab" aria-selected="true" data-list="featured">Pick up<span>おすすめ</span></button>
-          <button type="button" class="tab" role="tab" aria-selected="false" data-list="new">New arrivals<span>新着</span></button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-list="new">New in<span>新着</span></button>
         </div>
       </header>
 
@@ -106,8 +135,8 @@
         <button type="button" class="chip" data-filter="lifestyle" aria-pressed="false">Lifestyle</button>
       </div>
 
-      <!-- data/products.js の商品がここに自動で並びます -->
       <p class="products-notice" id="products-notice" hidden></p>
+      <!-- data/products.js の商品がここに自動で並びます -->
       <ul class="product-grid" id="product-grid" aria-live="polite"></ul>
 
       <noscript><p class="products-notice">商品は現在準備中です。</p></noscript>
@@ -118,49 +147,55 @@
        5. 商品カテゴリー
   ============================================= -->
   <section class="section category" id="category">
+    <span class="dots dots--category" aria-hidden="true"></span>
     <div class="container">
-      <header class="section-head">
-        <p class="eyebrow">Category</p>
-        <h2 class="section-title">カテゴリーから探す</h2>
+      <header class="section-head section-head--center">
+        <p class="label">Category</p>
+        <h2 class="display section-display">Find your <em>favorite</em></h2>
+        <p class="section-ja">カテゴリーから探す</p>
       </header>
 
       <ul class="category-grid">
         <li>
           <a class="category-card" href="#products" data-filter="beauty">
             <figure class="category-photo">
-              <img src="images/photos/category-beauty.jpg" alt="ユーカリと美容オイルのボトル（イメージ）" width="900" height="1125" loading="lazy">
+              <img src="images/photos/category-beauty.jpg" alt="大理石の上の美容液ボトル（イメージ）" width="900" height="1125" loading="lazy">
               <figcaption class="photo-note">Image</figcaption>
             </figure>
+            <span class="category-num">01</span>
             <span class="category-en">Beauty</span>
-            <span class="category-ja">美容</span>
+            <span class="category-ja">美容・コスメ</span>
           </a>
         </li>
         <li>
           <a class="category-card" href="#products" data-filter="wellness">
             <figure class="category-photo">
-              <img src="images/photos/category-wellness.jpg" alt="木のトレイにのせた急須と温かいお茶（イメージ）" width="900" height="1125" loading="lazy">
+              <img src="images/photos/category-wellness.jpg" alt="緑色のパウダーとお茶（イメージ）" width="900" height="1125" loading="lazy">
               <figcaption class="photo-note">Image</figcaption>
             </figure>
+            <span class="category-num">02</span>
             <span class="category-en">Wellness</span>
-            <span class="category-ja">健康</span>
+            <span class="category-ja">健康・インナーケア</span>
           </a>
         </li>
         <li>
           <a class="category-card" href="#products" data-filter="fashion">
             <figure class="category-photo">
-              <img src="images/photos/category-fashion.jpg" alt="ハンガーに掛けた生成りのニット（イメージ）" width="900" height="1125" loading="lazy">
+              <img src="images/photos/category-fashion.jpg" alt="ラックに掛けた洋服と帽子（イメージ）" width="900" height="1125" loading="lazy">
               <figcaption class="photo-note">Image</figcaption>
             </figure>
+            <span class="category-num">03</span>
             <span class="category-en">Fashion</span>
-            <span class="category-ja">ファッション</span>
+            <span class="category-ja">ファッション・小物</span>
           </a>
         </li>
         <li>
           <a class="category-card" href="#products" data-filter="lifestyle">
             <figure class="category-photo">
-              <img src="images/photos/category-lifestyle.jpg" alt="白い陶器のカップ（イメージ）" width="900" height="1125" loading="lazy">
+              <img src="images/photos/category-lifestyle.jpg" alt="タオルとボディブラシ、石けん（イメージ）" width="900" height="1125" loading="lazy">
               <figcaption class="photo-note">Image</figcaption>
             </figure>
+            <span class="category-num">04</span>
             <span class="category-en">Lifestyle</span>
             <span class="category-ja">暮らし・雑貨</span>
           </a>
@@ -176,32 +211,35 @@
   <section class="section feature" id="feature">
     <div class="container">
       <header class="section-head">
-        <p class="eyebrow">Feature</p>
-        <h2 class="section-title">特集</h2>
+        <div>
+          <p class="label">Feature</p>
+          <h2 class="display section-display">The <em>Journal</em></h2>
+          <p class="section-ja">季節のおすすめ・美容と健康の特集</p>
+        </div>
       </header>
 
       <div class="feature-grid">
-        <article class="feature-card feature-card--large">
+        <article class="feature-card feature-card--main">
           <figure class="feature-photo">
-            <img src="images/photos/feature-season.jpg" alt="淡い色の花束（イメージ）" width="1200" height="900" loading="lazy">
+            <img src="images/photos/feature-season.jpg" alt="タオルとボトル、チューリップ（イメージ）" width="1400" height="1000" loading="lazy">
             <figcaption class="photo-note">Image</figcaption>
           </figure>
           <div class="feature-body">
-            <p class="feature-label">Seasonal</p>
-            <h3 class="feature-title">季節のおすすめ</h3>
-            <p class="feature-text">季節の移ろいに合わせて、いま取り入れたいアイテムをご紹介します。</p>
+            <p class="feature-no">Vol.01 — Seasonal</p>
+            <h3 class="feature-title"><span class="display">Winter Ritual</span>季節のおすすめ</h3>
+            <p class="feature-text">乾燥が気になる季節に。心と肌をゆるめる、冬のセルフケア習慣をご紹介します。</p>
             <p class="coming-soon">Coming soon</p>
           </div>
         </article>
 
         <article class="feature-card">
           <figure class="feature-photo">
-            <img src="images/photos/feature-beauty.jpg" alt="手のひらでクリームを持つ様子（イメージ）" width="900" height="900" loading="lazy">
+            <img src="images/photos/feature-beauty.jpg" alt="ニットに添えた手とネイル（イメージ）" width="900" height="1000" loading="lazy">
             <figcaption class="photo-note">Image</figcaption>
           </figure>
           <div class="feature-body">
-            <p class="feature-label">Beauty care</p>
-            <h3 class="feature-title">美容特集</h3>
+            <p class="feature-no">Vol.02 — Beauty</p>
+            <h3 class="feature-title"><span class="display">Beauty Notes</span>美容特集</h3>
             <p class="feature-text">毎日のスキンケアを、自分をいたわる時間に。</p>
             <p class="coming-soon">Coming soon</p>
           </div>
@@ -209,13 +247,13 @@
 
         <article class="feature-card">
           <figure class="feature-photo">
-            <img src="images/photos/feature-wellness.jpg" alt="野菜を盛りつけた器（イメージ）" width="900" height="900" loading="lazy">
+            <img src="images/photos/feature-wellness.jpg" alt="グリーンスムージーと果物（イメージ）" width="900" height="1000" loading="lazy">
             <figcaption class="photo-note">Image</figcaption>
           </figure>
           <div class="feature-body">
-            <p class="feature-label">Wellness</p>
-            <h3 class="feature-title">健康特集</h3>
-            <p class="feature-text">心と身体を内側から整える、小さな習慣のヒント。</p>
+            <p class="feature-no">Vol.03 — Wellness</p>
+            <h3 class="feature-title"><span class="display">Inner Green</span>健康特集</h3>
+            <p class="feature-text">内側から整える、小さな習慣のヒント。</p>
             <p class="coming-soon">Coming soon</p>
           </div>
         </article>
@@ -228,27 +266,27 @@
   ============================================= -->
   <section class="section story" id="story">
     <div class="container story-inner">
-      <figure class="story-photo">
-        <img src="images/photos/story.jpg" alt="植物と自然素材の家具がある明るい部屋（イメージ）" width="1200" height="1400" loading="lazy">
-        <figcaption class="photo-note">Image</figcaption>
-      </figure>
+      <div class="story-visual">
+        <span class="dots dots--story" aria-hidden="true"></span>
+        <figure class="story-photo">
+          <img src="images/photos/story.jpg" alt="植物と自然素材の照明があるリビング（イメージ）" width="1200" height="1400" loading="lazy">
+          <figcaption class="photo-note">Image</figcaption>
+        </figure>
+      </div>
 
       <div class="story-text">
-        <p class="eyebrow">Our story</p>
-        <h2 class="section-title">ブランドストーリー</h2>
+        <p class="label">Our story</p>
+        <h2 class="display section-display">Live <em>beautifully,</em><br>with nature.</h2>
+        <p class="section-ja">ブランドストーリー</p>
         <p>
-          綺麗は、特別な日のためだけのものではありません。<br class="pc-only">
-          朝のスキンケア、ていねいに淹れる一杯、<br class="pc-only">
-          お気に入りの服に袖を通すひととき。
+          綺麗は、特別な日のためだけのものではありません。
+          朝のスキンケア、ていねいに淹れる一杯、お気に入りの服に袖を通すひととき。
+          そんな日々の小さな習慣の積み重ねが、未来のあなたを美しくしていきます。
         </p>
         <p>
-          そんな日々の小さな習慣の積み重ねが、<br class="pc-only">
-          未来のあなたを美しくしていきます。
-        </p>
-        <p>
-          LILLY BLOOMは、「自分を大切にすること」から始まる美しさを信じています。<br class="pc-only">
-          自然の恵みを感じながら、女性が自分らしく、心豊かに過ごせるように。<br class="pc-only">
-          心と身体にやさしいものを、ひとつひとつ選んでお届けします。
+          LILLY BLOOMは、「自分を大切にすること」から始まる美しさを信じています。
+          自然の美しさを暮らしに取り入れながら、年齢を重ねるほどに自分らしく輝けるように。
+          心と身体にやさしく、毎日が少し楽しくなるものを、ひとつひとつ選んでお届けします。
         </p>
         <p class="story-sign">LILLY BLOOM <span>by AINA</span></p>
       </div>
@@ -256,14 +294,16 @@
   </section>
 
   <!-- ============================================
-       8. SNS
+       8. 公式アカウント
        URLは js/config.js で管理しています（空欄は「準備中」）。
   ============================================= -->
   <section class="section sns" id="sns">
-    <div class="container narrow">
-      <header class="section-head">
-        <p class="eyebrow">Follow us</p>
-        <h2 class="section-title">公式アカウント</h2>
+    <span class="dots dots--sns" aria-hidden="true"></span>
+    <div class="container">
+      <header class="section-head section-head--center">
+        <p class="label label--light">Follow us</p>
+        <h2 class="display section-display">Stay in <em>bloom</em></h2>
+        <p class="section-ja">新作や特集のお知らせを公式アカウントでお届けします</p>
       </header>
       <ul class="sns-list" id="sns-list"></ul>
       <noscript><p class="products-notice">公式アカウントは現在準備中です。</p></noscript>
@@ -285,9 +325,9 @@
       <div>
         <p class="footer-heading">Shop</p>
         <ul>
-          <li><a href="#products" data-filter="beauty">美容</a></li>
-          <li><a href="#products" data-filter="wellness">健康</a></li>
-          <li><a href="#products" data-filter="fashion">ファッション</a></li>
+          <li><a href="#products" data-filter="beauty">美容・コスメ</a></li>
+          <li><a href="#products" data-filter="wellness">健康・インナーケア</a></li>
+          <li><a href="#products" data-filter="fashion">ファッション・小物</a></li>
           <li><a href="#products" data-filter="lifestyle">暮らし・雑貨</a></li>
         </ul>
       </div>
@@ -312,8 +352,9 @@
     </nav>
   </div>
 
+  <div class="footer-dots" aria-hidden="true"></div>
   <div class="container footer-bottom">
-    <p class="footer-note">※ 掲載している写真はイメージです。実際の商品ではありません。写真：Unsplash</p>
+    <p class="footer-note">※ 「Image」と表示している写真はイメージです。実際の販売商品ではありません。写真：Unsplash</p>
     <p class="copyright">© <span id="year">2026</span> AINA / LILLY BLOOM</p>
   </div>
 </footer>

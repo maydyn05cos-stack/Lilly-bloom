@@ -34,9 +34,13 @@ window.LILLY_CONFIG = {
   /* 商品が未登録のときに表示する「イメージ写真」
      ※ 実際の商品ではありません。商品を登録すると自動で表示されなくなります。 */
   sampleImages: [
-    { src: "images/photos/sample-1.jpg", alt: "ラベンダーと手づくり石けん（イメージ）" },
-    { src: "images/photos/sample-2.jpg", alt: "白い背景の観葉植物（イメージ）" },
-    { src: "images/photos/sample-3.jpg", alt: "ハンガーに掛けたナチュラルカラーの服（イメージ）" },
-    { src: "images/photos/sample-4.jpg", alt: "ミントグリーンの鉢の多肉植物（イメージ）" }
+    { src: "images/photos/sample-1.jpg", category: "beauty",    alt: "スキンケアバームのイメージ" },
+    { src: "images/photos/sample-2.jpg", category: "beauty",    alt: "フェイスローラーと天然石のイメージ" },
+    { src: "images/photos/sample-5.jpg", category: "beauty",    alt: "ピンクのリップバームのイメージ" },
+    { src: "images/photos/sample-3.jpg", category: "wellness",  alt: "グリーンのドリンクのイメージ" },
+    { src: "images/photos/sample-6.jpg", category: "fashion",   alt: "ジャケットとデニムのイメージ" },
+    { src: "images/photos/sample-4.jpg", category: "fashion",   alt: "ゴールドのアクセサリーのイメージ" },
+    { src: "images/photos/sample-7.jpg", category: "lifestyle", alt: "白い花瓶のイメージ" },
+    { src: "images/photos/sample-8.jpg", category: "lifestyle", alt: "陶器のカップのイメージ" }
   ]
 };

@@ -34,6 +34,7 @@ Lilly-bloom/
 ## よくある更新作業
 
 - **商品を追加する** … 商品写真を `images/products/` に入れ、`data/products.js` に見本どおり追記します。商品を1つでも登録すると、イメージ写真の仮表示は自動で消えます。
+- **イメージ写真を差し替える** … 商品未登録時の写真は `js/config.js` の `sampleImages` で設定しています。
 - **SNSのURLを登録する** … `js/config.js` の `url: ""` に正式なURLを入れます（Instagram / Threads / note / 楽天ROOM）。空のままだと「準備中」と表示されます。
 - **色を変える** … `css/style.css` の先頭（`:root`）の色を変更します。
 

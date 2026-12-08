@@ -129,12 +129,14 @@
 
   /* 商品未登録時のイメージカード（実際の商品ではないことを明記） */
   function sampleCard(s) {
+    var cat = categories[s.category] || { en: "" };
     return (
       '<li class="product-card product-card--sample">' +
       '<div class="product-photo">' +
       '<img src="' + escapeHtml(s.src) + '" alt="' + escapeHtml(s.alt) + '" loading="lazy">' +
       '<span class="sample-tag">Image</span>' +
       "</div>" +
+      '<p class="product-cat">' + escapeHtml(cat.en) + "</p>" +
       '<p class="sample-status">商品準備中</p>' +
       "</li>"
     );
@@ -153,12 +155,15 @@
     var cat = categories[state.filter];
     var label = state.list === "new" ? "新着アイテム" : "おすすめアイテム";
     var text = (cat ? cat.ja + "の" : "") + label + "は現在準備中です。";
-    if (!products.length) text += "掲載している写真はイメージで、実際の商品ではありません。";
+    if (!products.length) text += "「Image」と表示している写真はイメージで、実際の商品ではありません。";
     if (notice) {
       notice.textContent = text;
       notice.hidden = false;
     }
-    grid.innerHTML = products.length ? "" : (config.sampleImages || []).map(sampleCard).join("");
+    var samples = (config.sampleImages || []).filter(function (s) {
+      return state.filter === "all" || s.category === state.filter;
+    });
+    grid.innerHTML = products.length ? "" : samples.map(sampleCard).join("");
   }
 
   function setActive(container, attr, value) {

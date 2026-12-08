@@ -1,22 +1,36 @@
 # 写真のクレジット・ライセンス
 
-`images/photos/` の写真はすべて **Unsplash** の写真です（Unsplash License：商用利用可・クレジット表記は任意）。
-https://unsplash.com/license
+`images/photos/` の写真はすべて **Unsplash** の写真です。
+
+- ライセンス：Unsplash License（https://unsplash.com/license）
+  - 商用・非商用を問わず無料で使用できます。許可やクレジット表記は不要です（このファイルで出典を記録しています）。
+  - 禁止事項：写真をそのまま（加工せずに）販売すること、Unsplashと同様の写真配信サービスを作ること。
+- 人物が写っている写真（hero-2.jpg）は、LILLY BLOOMの関係者や商品の利用者として紹介しないでください。
+- ブランドのロゴや商品名がはっきり写っている写真は使用していません。
 
 **いずれもイメージ写真であり、LILLY BLOOMの実際の商品ではありません。**
-実際の商品写真ができたら、`images/products/` に保存し `data/products.js` に登録してください。
+サイト上では写真の隅に「Image」と表示しています。
+実際の商品写真ができたら `images/products/` に保存し、`data/products.js` に登録してください。
 
 | ファイル | 使用場所 | 元画像 |
 |---|---|---|
-| hero.jpg | メインビジュアル | https://images.unsplash.com/photo-1561181286-d3fee7d55364 |
-| category-beauty.jpg | カテゴリー（美容） | https://images.unsplash.com/photo-1617897903246-719242758050 |
-| category-wellness.jpg | カテゴリー（健康） | https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9 |
-| category-fashion.jpg | カテゴリー（ファッション） | https://images.unsplash.com/photo-1434389677669-e08b4cac3105 |
-| category-lifestyle.jpg | カテゴリー（暮らし・雑貨） | https://images.unsplash.com/photo-1610701596007-11502861dcfa |
-| feature-season.jpg | 特集（季節のおすすめ） | https://images.unsplash.com/photo-1563241527-3004b7be0ffd |
-| feature-beauty.jpg | 特集（美容） | https://images.unsplash.com/photo-1619451334792-150fd785ee74 |
-| feature-wellness.jpg | 特集（健康） | https://images.unsplash.com/photo-1490645935967-10de6ba17061 |
-| story.jpg | ブランドストーリー | https://images.unsplash.com/photo-1558603668-6570496b66f8 |
-| sample-1〜4.jpg | 商品未登録時のイメージ | photo-1600857544200-b2f666a9a2ec / photo-1501004318641-b39e6451bec6 / photo-1490481651871-ab68de25d43d / photo-1485955900006-10f4d324d411 |
+| hero-1.jpg | メインビジュアル（左） | https://images.unsplash.com/photo-1608571423902-eed4a5ad8108 |
+| hero-2.jpg | メインビジュアル（右） | https://images.unsplash.com/photo-1515372039744-b8f02a3ae446 |
+| category-beauty.jpg | カテゴリー（美容） | https://images.unsplash.com/photo-1576426863848-c21f53c60b19 |
+| category-wellness.jpg | カテゴリー（健康） | https://images.unsplash.com/photo-1582793988951-9aed5509eb97 |
+| category-fashion.jpg | カテゴリー（ファッション） | https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3 |
+| category-lifestyle.jpg | カテゴリー（暮らし・雑貨） | https://images.unsplash.com/photo-1590439471364-192aa70c0b53 |
+| feature-season.jpg | 特集（季節のおすすめ） | https://images.unsplash.com/photo-1540555700478-4be289fbecef |
+| feature-beauty.jpg | 特集（美容） | https://images.unsplash.com/photo-1607779097040-26e80aa78e66 |
+| feature-wellness.jpg | 特集（健康） | https://images.unsplash.com/photo-1610970881699-44a5587cabec |
+| story.jpg | ブランドストーリー | https://images.unsplash.com/photo-1615529182904-14819c35db37 |
+| sample-1.jpg | 商品未登録時のイメージ（美容） | https://images.unsplash.com/photo-1599305090598-fe179d501227 |
+| sample-2.jpg | 商品未登録時のイメージ（美容）※ラベル部分を除いて切り抜き | https://images.unsplash.com/photo-1600428877878-1a0fd85beda8 |
+| sample-3.jpg | 商品未登録時のイメージ（健康） | https://images.unsplash.com/photo-1515823064-d6e0c04616a7 |
+| sample-4.jpg | 商品未登録時のイメージ（ファッション） | https://images.unsplash.com/photo-1617038220319-276d3cfab638 |
+| sample-5.jpg | 商品未登録時のイメージ（美容） | https://images.unsplash.com/photo-1611080541599-8c6dbde6ed28 |
+| sample-6.jpg | 商品未登録時のイメージ（ファッション） | https://images.unsplash.com/photo-1495121605193-b116b5b9c5fe |
+| sample-7.jpg | 商品未登録時のイメージ（暮らし・雑貨） | https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c |
+| sample-8.jpg | 商品未登録時のイメージ（暮らし・雑貨） | https://images.unsplash.com/photo-1610701596007-11502861dcfa |
 
 `images/logo-horizontal.jpg` は、既存のロゴ画像（IMG_7164.jpeg）から花と文字を切り出してヘッダー用に横並びにしたものです。
